@@ -191,3 +191,11 @@ ashare-alpha158/
 - 加因子：在 `alpha_factors.json` 里加 `{"name": "...", "expr": "..."}`，求值器支持就能直接生效
 - 加中性化：在 `cs_rank` 前按行业分组去均值
 - 换成 qlib 的模型：把 `model.py` 的 LightGBM 换成 `qlib.contrib.model.gbdt`，标签/切分逻辑可直接复用
+
+–––
+
+## 🔮 Future Plan with Grok (Grok Builders Application)
+I am applying for early access to the Grok API to upgrade this quantitative project:
+- **Explainable AI**: Integrate Grok to analyze the LightGBM feature importances and explain *why* a specific stock is ranked in the top 30.
+- **Natural Language Factor Generation**: Use Grok to translate plain trading ideas into executable Alpha158 Python code.
+- **Smart Screener**: Allow users to ask Grok for custom stock filters (e.g., "Find tech stocks with low volatility") and automatically apply them.
